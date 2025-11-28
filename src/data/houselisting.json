@@ -1,0 +1,87 @@
+ [
+  {
+    "id": 1,
+    "title": "Luxury 4-Bedroom Duplex",
+    "price": 85000000,
+    "location": "Lekki Phase 1, Lagos",
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "size": 3800,
+    "category": "Duplex",
+    "status": "For Sale",
+    "description": "A modern luxury duplex with spacious living areas, fully fitted kitchen, walk-in closets, and a beautiful outdoor terrace.",
+    "images": [
+      "https://i.pinimg.com/736x/8f/12/d6/8f12d6c2cdb09f4405629378afc17a28.jpg",
+      "https://i.pinimg.com/736x/8f/12/d6/8f12d6c2cdb09f4405629378afc17a28.jpg",
+      "https://i.pinimg.com/736x/85/07/50/850750e108d0b5519961808fb3773b3e.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Modern 2-Bedroom Apartment",
+    "price": 3500000,
+    "location": "Gwarinpa, Abuja",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "size": 1200,
+    "category": "Apartment",
+    "status": "For Rent",
+    "description": "A fully serviced apartment with 24/7 security, constant electricity, spacious rooms, and a fitted kitchen.",
+    "images": [
+      "https://i.pinimg.com/736x/40/91/2a/40912a4f890bf333bf13dc22c5a9512e.jpg",
+      "https://i.pinimg.com/736x/ae/de/28/aede28ae1bed505aa5615912ee54a9b5.jpg",
+      "https://i.pinimg.com/736x/45/37/66/453766e06e59e2942bb2850c273f6409.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Elegant 5-Bedroom Mansion",
+    "price": 250000000,
+    "location": "Banana Island, Lagos",
+    "bedrooms": 5,
+    "bathrooms": 6,
+    "size": 5000,
+    "category": "Mansion",
+    "status": "For Sale",
+    "description": "A premium mansion featuring a swimming pool, smart home automation, cinema room, gym, and waterfront view.",
+    "images": [
+      "https://i.pinimg.com/736x/b5/80/83/b58083c4f22bf2236b3e2b260497020f.jpg",
+      "https://i.pinimg.com/736x/6a/8d/e2/6a8de2969b43c7209255f31b1234eb83.jpg",
+      "https://i.pinimg.com/736x/7e/52/30/7e52301c7412bc5eaa65e85201d1b08f.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "3-Bedroom Terrace House",
+    "price": 60000000,
+    "location": "Chevron Drive, Lekki, Lagos",
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "size": 2500,
+    "category": "Terrace",
+    "status": "For Sale",
+    "description": "A stylish terrace home with modern finishing, good road network, ample parking space, and fitted wardrobes.",
+    "images": [
+      "https://i.pinimg.com/1200x/e6/22/d9/e622d95ade1979bffb5af0501a7961b3.jpg",
+      "https://i.pinimg.com/1200x/33/d7/de/33d7de275e0944855675ac56f326bcef.jpg",
+      "https://i.pinimg.com/736x/28/1e/ea/281eeaeecb224a96c97cfa19c055e3f6.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Fully Furnished 1-Bedroom Studio",
+    "price": 1700000,
+    "location": "Victoria Island, Lagos",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "size": 750,
+    "category": "Studio",
+    "status": "For Rent",
+    "description": "A clean and well-furnished studio apartment ideal for working professionals. Comes with WiFi, electricity, and security.",
+    "images": [
+      "https://i.pinimg.com/1200x/a7/fa/7b/a7fa7b64cd2b61b58cb036ceb62e9b6c.jpg",
+      "https://i.pinimg.com/736x/88/fc/2e/88fc2e0c4ba20444848840c86b96d460.jpg",
+      "https://i.pinimg.com/736x/fe/e4/2c/fee42c46cc11829f7f9cfd66ed991e8b.jpg"
+    ]
+  }
+]
